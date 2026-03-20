@@ -1,0 +1,30 @@
+programa {
+  funcao inicio() {
+
+
+    real ValorCompra
+    inteiro TipoPagamento
+    inteiro ValorComDesconto, ValorDesconto
+
+    escreva("Digite o valor da compra: ")
+    leia(ValorCompra)
+
+    escreva("Digite a forma de pagamento: 1 - À Vista / 2 - Parcelado \n")
+    leia(TipoPagamento)
+
+    
+    se(ValorCompra >= 100 e TipoPagamento == 1){
+
+      ValorDesconto = ValorCompra * 10/100
+      ValorComDesconto = ValorCompra - ValorDesconto
+      
+      }senao{
+        ValorDesconto = ValorCompra * 5/100
+        ValorComDesconto = ValorCompra - ValorDesconto
+
+      }
+
+      escreva("O valor com desconto é: ", ValorComDesconto)
+    
+  }
+}
